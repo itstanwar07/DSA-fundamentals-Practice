@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/Arrays questions/Arrays questions.iml" filepath="$PROJECT_DIR$/Arrays questions/Arrays questions.iml" />
       <module fileurl="file://$PROJECT_DIR$/Conditional-loops/Conditional-loops.iml" filepath="$PROJECT_DIR$/Conditional-loops/Conditional-loops.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/DSA-fundamentals-Practice.iml" filepath="$PROJECT_DIR$/.idea/DSA-fundamentals-Practice.iml" />
       <module fileurl="file://$PROJECT_DIR$/First-java-Programs/First-java-Programs.iml" filepath="$PROJECT_DIR$/First-java-Programs/First-java-Programs.iml" />
