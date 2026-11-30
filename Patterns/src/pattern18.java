@@ -1,4 +1,4 @@
-// To print the Alpha-Triangle Pattern
+// To print the Alpha-Triangle Pattern (reverse character right angle triangle)
 
 import java.util.Scanner;
 
